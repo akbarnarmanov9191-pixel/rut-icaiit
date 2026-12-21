@@ -15,3 +15,15 @@ Requirements: Python 3.10+, numpy, scipy, scikit-learn, openpyxl.
     python rutmodel.py
 
 Results are written to `results.json`.
+
+## Revision 1 (v1.1)
+
+Analyses added after peer review (ICAIIT paper 61): nested log-linear models compared by AICc,
+leave-one-out and grouped (leave-one-mixture–binder-combination-out) cross-validation; baselines
+(linear regression, random forest, monotone histogram gradient boosting, Gaussian process);
+Student-t prediction intervals and their LOOCV coverage; Tobit sensitivity for the censored value;
+segmented regression with 0/1/2 breakpoints chosen by BIC and bootstrap breakpoint intervals;
+binder selection using the SHRP pavement-temperature model and the upper 90 % prediction bound.
+
+Code and recorded outputs: `revision/`. Environment: Python 3.13.18, NumPy 2.5.3, pandas 3.0.5,
+SciPy 1.18.1, scikit-learn 1.9.1; random seed 0.
