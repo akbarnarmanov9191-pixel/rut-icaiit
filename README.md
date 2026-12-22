@@ -27,3 +27,8 @@ binder selection using the SHRP pavement-temperature model and the upper 90 % pr
 
 Code and recorded outputs: `revision/`. Environment: Python 3.13.18, NumPy 2.5.3, pandas 3.0.5,
 SciPy 1.18.1, scikit-learn 1.9.1; random seed 0.
+
+## Revision 2 (v1.2)
+
+`revision/temperature_sensitivity_round2.py`: sensitivity of the binder selection to a ±3 °C shift of the design
+pavement temperature and the binomial interval of the one-sided LOOCV coverage.
