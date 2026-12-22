@@ -30,5 +30,10 @@ SciPy 1.18.1, scikit-learn 1.9.1; random seed 0.
 
 ## Revision 2 (v1.2)
 
-`revision/temperature_sensitivity_round2.py`: sensitivity of the binder selection to a ±3 °C shift of the design
-pavement temperature and the binomial interval of the one-sided LOOCV coverage.
+All values were checked against the original test sheets.
+
+- `data/rut_curves.xlsx`: aggregate labels corrected (type B at 50 and 60 C and type V were interchanged between dolomite and granite); readings unchanged.
+- `data/final_rut_depth.csv`: data set II, 21 values with their sources. It replaces the 27 values used in v1.0 and v1.1.
+- `revision/final_model_round2.py`: selected model, prediction bounds, leave-one-out errors and binder selection with a +/-3 C temperature shift.
+- `revision/revision2_analysis.ipynb`: model comparison, intervals, Tobit fit and figures with recorded outputs.
+- `revision/revision_analysis.ipynb`: round 1 analysis; its final rut-depth part is superseded, its rut-growth part is still valid.
