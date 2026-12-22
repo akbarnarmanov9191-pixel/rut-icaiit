@@ -1,0 +1,12 @@
+{
+  "title": "Code and data for: Cross-Validated Rut-Growth Modelling and Climate-Based Asphalt Binder Selection Using Small-Sample Wheel-Tracking Data",
+  "description": "Rut-growth curves, final rut depths and Python code for the ICAIIT paper (Paper 61), revision 2.",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Urokov, Aslidin", "affiliation": "Tashkent State Transport University", "orcid": "0000-0002-9412-2708"},
+    {"name": "Narmanov, Akbar", "affiliation": "Tashkent State Transport University", "orcid": "0000-0001-9644-6629"},
+    {"name": "Tashev, Dilmurod", "affiliation": "Fergana State Technical University", "orcid": "0000-0003-3897-3820"},
+    {"name": "Ashurov, Elyor", "affiliation": "Termez State University of Engineering and Agrotechnologies", "orcid": "0009-0005-5885-0133"}
+  ],
+  "keywords": ["asphalt concrete", "rutting", "wheel-tracking test", "cross-validation", "prediction interval", "binder selection"]
+}
