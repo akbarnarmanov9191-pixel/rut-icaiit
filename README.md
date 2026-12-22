@@ -30,7 +30,7 @@ SciPy 1.18.1, scikit-learn 1.9.1; random seed 0.
 
 ## Revision 2 (v1.2)
 
-All values were checked against the original test sheets.
+The values were checked against the original test sheets; the PMB 40 values are taken from the thesis tables.
 
 - `data/rut_curves.xlsx`: aggregate labels corrected (type B at 50 and 60 C and type V were interchanged between dolomite and granite); readings unchanged.
 - `data/final_rut_depth.csv`: data set II, 21 values with their sources. It replaces the 27 values used in v1.0 and v1.1.

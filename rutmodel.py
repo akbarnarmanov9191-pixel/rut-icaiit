@@ -70,6 +70,8 @@ r2=np.array([s[4] for s in stages]); r1=np.array([s[3] for s in stages]); r3=np.
 summ2=dict(b1=(int(b1s.min()),int(b1s.max()),float(np.median(b1s))),b2=(int(b2s.min()),int(b2s.max()),float(np.median(b2s))),
            rate1_over_rate2=(float((r1/r2).min()),float((r1/r2).max())),share1000=(float(min(share)),float(max(share))))
 # ---------------- Part 3: final rut depth model on Series II (article Table 6)
+# NOTE (v1.2): the final rut-depth values below are those of v1.0/v1.1 and are superseded by data/final_rut_depth.csv
+# and revision/final_model_round2.py. The rut-growth part of this script is still valid.
 S2={('A','BND 60/90'):[3.26,4.38,8.51],('A','BND 50/70'):[1.85,3.85,4.62],('A','PMB 40'):[1.58,3.38,4.06],
 ('B','BND 60/90'):[3.90,4.79,9.15],('B','BND 50/70'):[1.61,2.82,6.09],('B','PMB 40'):[1.44,2.41,5.18],
 ('V','BND 60/90'):[5.97,7.70,None],('V','BND 50/70'):[5.29,6.81,14.08],('V','PMB 40'):[5.07,6.55,12.15]}
