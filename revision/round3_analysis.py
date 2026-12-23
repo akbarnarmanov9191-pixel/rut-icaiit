@@ -18,14 +18,31 @@ SEL = 'both (selected)'
 
 def load(swap=False):
     D = pd.read_csv(ROOT / 'data' / 'final_rut_depth.csv').rename(columns={'temperature_C': 'T', 'rut_depth_mm': 'h'})
-    if swap:   # PMB 40 values of types A and B at 50 and 60 C as in thesis Table 2.17
-        for T, a, b in ((50, 1.44, 1.58), (60, 2.41, 3.38)):
+    if swap:   # PMB 40 values of types A and B at 50 and 60 C interchanged, as used in rounds 1 and 2
+        for T, a, b in ((50, 1.58, 1.44), (60, 3.38, 2.41)):
             q = (D.binder == 'PMB 40') & (D['T'] == T)
             D.loc[q & (D.type == 'A'), 'h'] = a; D.loc[q & (D.type == 'B'), 'h'] = b
     D['z'] = (D['T'] - 60) / 10; D['z2'] = D.z ** 2
     for k, c, v in (('B', 'type', 'B'), ('V', 'type', 'V'), ('b57', 'binder', 'BND 50/70'), ('pmb', 'binder', 'PMB 40')): D[k] = (D[c] == v) * 1.
     D['combo'] = D.type + ' ' + D.binder
     return D[D.censored == 0].reset_index(drop=True)
+
+def aicc(U, nm):
+    X = design(U[SPECS[nm]].values); y = np.log(U.h.values); n, p = X.shape; k = p + 1   # residual variance counted
+    return n * np.log(((y - X @ ols(X, y)) ** 2).mean()) + 2 * k + 2 * k * (k + 1) / (n - k - 1)
+
+def type_b(U):
+    """Heavy-traffic limits (4.0 mm) from the model with a separate type B term."""
+    X = design(U[SPECS['without z2']].values); y = np.log(U.h.values); n, p = X.shape; c = ols(X, y)
+    s2 = ((y - X @ c) ** 2).sum() / (n - p); G = np.linalg.inv(X.T @ X); q = stats.t.ppf(.975, n - p) * np.sqrt(s2 * G[2, 2])
+    print('type B factor', np.exp([c[2], c[2] - q, c[2] + q]).round(2))
+    for t in 'AB':
+        r = []
+        for a in range(36, 47):
+            for b in ('BND 60/90', 'BND 50/70', 'PMB 40', 'none'):
+                x = np.array([1, (min(max(shrp(a), 50), 70) - 60) / 10, t == 'B', 0, b == 'BND 50/70', b == 'PMB 40'], float)
+                if b == 'none' or np.exp(x @ c + stats.t.ppf(.9, n - p) * np.sqrt(s2 * (1 + x @ G @ x))) <= 4.0: r.append(f'{a}: {b}'); break
+        print('type', t, r)
 
 design = lambda X: np.column_stack([np.ones(len(X)), X])
 ols = lambda X, v: np.linalg.lstsq(X, v, rcond=None)[0]
@@ -75,7 +92,8 @@ if __name__ == '__main__':
         lo, g = cv(U, nm); rows.append([nm, *metrics(y, lo), *metrics(y[k6], g[k6])])
         if nm == SEL: gs = g
     print('Leave-one-out (20 values) | grouped, six folds of types A and B (18 values)')
-    print(pd.DataFrame(rows, columns=['model', 'RMSE', 'MAE', 'MAPE', 'R2', 'gRMSE', 'gMAE', 'gMAPE', 'gR2']).round(3).to_string(index=False))
+    print(pd.DataFrame(rows, columns=['model', 'RMSE', 'MAE', 'MAPE', 'R2', 'gRMSE', 'gMAE', 'gMAPE', 'gR2']).round(4).to_string(index=False))
+    print('AICc', {q: round(aicc(U, q), 2) for q in SPECS}); type_b(U)
     print('\nFolds of the selected model')
     for q in U.combo.unique():
         m = (U.combo == q).values

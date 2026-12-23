@@ -5,18 +5,18 @@ granite,A,BND 60/90,70,8.51,0,test sheet
 granite,A,BND 50/70,50,1.85,0,test sheet
 granite,A,BND 50/70,60,3.85,0,test sheet
 granite,A,BND 50/70,70,4.62,0,test sheet
-granite,A,PMB 40,50,1.58,0,thesis table
-granite,A,PMB 40,60,3.38,0,thesis table
-granite,A,PMB 40,70,4.06,0,thesis table
+granite,A,PMB 40,50,1.44,0,thesis Table 2.17
+granite,A,PMB 40,60,2.41,0,thesis Table 2.17
+granite,A,PMB 40,70,4.06,0,thesis Table 2.17
 granite,B,BND 60/90,50,4.43,0,test sheet
 granite,B,BND 60/90,60,6.50,0,test sheet
 granite,B,BND 60/90,70,9.16,0,test sheet
 granite,B,BND 50/70,50,1.61,0,"test sheet, mean of 1.16 and 2.07"
 granite,B,BND 50/70,60,2.82,0,"test sheet, mean of 3.00 and 2.63"
 granite,B,BND 50/70,70,6.09,0,test sheet
-granite,B,PMB 40,50,1.44,0,thesis table
-granite,B,PMB 40,60,2.41,0,thesis table
-granite,B,PMB 40,70,5.18,0,thesis table
+granite,B,PMB 40,50,1.58,0,thesis Table 2.17
+granite,B,PMB 40,60,3.38,0,thesis Table 2.17
+granite,B,PMB 40,70,5.18,0,thesis Table 2.17
 granite,V,BND 60/90,50,5.97,0,test sheet
 granite,V,BND 60/90,60,7.70,0,test sheet
 granite,V,BND 60/90,70,15.00,1,"test sheet, stopped at 8000 cycles"

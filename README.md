@@ -43,6 +43,6 @@ The values were checked against the original test sheets; the PMB 40 values are 
 - `data/observations_round3.csv`: all 27 observations of the first version next to the revised values, with status (used, censored, excluded), source, value type and parallel readings.
 - `data/field_temperatures.csv`: air and pavement temperature maxima of the 14 regions (data set III).
 - `revision/round3_analysis.py`: grouped cross-validation without the type V fold, whose coefficient is not identifiable; RMSE, MAE, MAPE and R2 for all models; results by fold; check of the PMB 40 values; deterministic temperature scenarios of +/-3 and +/-6.6 C. It replaces the seven-fold grouped errors in `revision/revision2_analysis.ipynb`, where the type V coefficient was silently set to zero.
-- The thesis gives the PMB 40 values of types A and B at 50 and 60 C differently in Figures 2.21-2.23 (used here) and in Table 2.17 (interchanged). The selected model pools types A and B and is not affected.
+- PMB 40 values of types A and B at 50 and 60 C follow Table 2.17 of the thesis. Figures 2.21-2.23 of the thesis and versions v1.0-v1.2 of this repository give them interchanged. The selected model pools types A and B, so its coefficients, leave-one-out errors, bounds and recommendations are the same in both cases; the errors of the models with a type B term and all grouped errors differ. `revision2_analysis.ipynb` was run with the earlier assignment.
 
 Run: `python revision/round3_analysis.py`
