@@ -1,0 +1,28 @@
+aggregate,type,binder,temperature_C,rut_depth_mm,status,value_type,parallel_readings_mm,source,round1_value_mm,note
+granite,A,BND 60/90,50,3.26,used,single preserved curve,,test sheet,3.26,
+granite,A,BND 60/90,60,4.38,used,single preserved curve,,test sheet,4.38,
+granite,A,BND 60/90,70,8.51,used,single preserved curve,,test sheet,8.51,
+granite,A,BND 50/70,50,1.85,used,single preserved curve,,test sheet,1.85,
+granite,A,BND 50/70,60,3.85,used,single preserved curve,,test sheet,3.85,
+granite,A,BND 50/70,70,4.62,used,single preserved curve,,test sheet,4.62,
+granite,A,PMB 40,50,1.58,used,reported value,,thesis Figures 2.21-2.23 and conclusions,1.58,thesis Table 2.17 gives 1.44 for type A and 1.58 for type B
+granite,A,PMB 40,60,3.38,used,reported value,,thesis Figures 2.21-2.23 and conclusions,3.38,thesis Table 2.17 gives 2.41 for type A and 3.38 for type B
+granite,A,PMB 40,70,4.06,used,reported value,,thesis Figures 2.21-2.23 and conclusions,4.06,
+granite,B,BND 60/90,50,4.43,used,single preserved curve,,test sheet,3.90,round 1 value was taken from the dolomite sheet
+granite,B,BND 60/90,60,6.50,used,single preserved curve,,test sheet,4.79,round 1 value was taken from the dolomite sheet
+granite,B,BND 60/90,70,9.16,used,single preserved curve,,test sheet,9.15,
+granite,B,BND 50/70,50,1.61,used,mean of two specimens,1.16; 2.07,test sheet,1.61,SD 0.64 mm
+granite,B,BND 50/70,60,2.82,used,mean of two specimens,3.00; 2.63,test sheet,2.82,SD 0.26 mm
+granite,B,BND 50/70,70,6.09,used,single preserved curve,,test sheet,6.09,
+granite,B,PMB 40,50,1.44,used,reported value,,thesis Figures 2.21-2.23 and conclusions,1.44,see type A
+granite,B,PMB 40,60,2.41,used,reported value,,thesis Figures 2.21-2.23 and conclusions,2.41,see type A
+granite,B,PMB 40,70,5.18,used,reported value,,thesis Figures 2.21-2.23 and conclusions,5.18,
+granite,V,BND 60/90,50,5.97,used,single preserved curve,,test sheet,5.97,
+granite,V,BND 60/90,60,7.70,used,single preserved curve,,test sheet,7.70,
+granite,V,BND 60/90,70,15.00,censored,single preserved curve,,test sheet,15.00,15 mm limit reached at 8000 cycles
+granite,V,BND 50/70,50,,excluded,,7.01; 10.04,test sheet,5.29,preserved records disagree with the round 1 value
+granite,V,BND 50/70,60,,excluded,,,test sheet,6.81,preserved records are close to the 15 mm limit
+granite,V,BND 50/70,70,,excluded,,,test sheet,14.08,preserved records are close to the 15 mm limit
+granite,V,PMB 40,50,,excluded,,,thesis,5.07,no test sheet; the thesis reports two different values
+granite,V,PMB 40,60,,excluded,,,thesis,6.55,no test sheet; the thesis reports two different values
+granite,V,PMB 40,70,,excluded,,,thesis,12.15,no test sheet; the thesis reports two different values

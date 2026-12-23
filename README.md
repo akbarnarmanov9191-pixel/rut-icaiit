@@ -37,3 +37,12 @@ The values were checked against the original test sheets; the PMB 40 values are 
 - `revision/final_model_round2.py`: selected model, prediction bounds, leave-one-out errors and binder selection with a +/-3 C temperature shift.
 - `revision/revision2_analysis.ipynb`: model comparison, intervals, Tobit fit and figures with recorded outputs.
 - `revision/revision_analysis.ipynb`: round 1 analysis; its final rut-depth part is superseded, its rut-growth part is still valid.
+
+## Revision 3 (v1.3)
+
+- `data/observations_round3.csv`: all 27 observations of the first version next to the revised values, with status (used, censored, excluded), source, value type and parallel readings.
+- `data/field_temperatures.csv`: air and pavement temperature maxima of the 14 regions (data set III).
+- `revision/round3_analysis.py`: grouped cross-validation without the type V fold, whose coefficient is not identifiable; RMSE, MAE, MAPE and R2 for all models; results by fold; check of the PMB 40 values; deterministic temperature scenarios of +/-3 and +/-6.6 C. It replaces the seven-fold grouped errors in `revision/revision2_analysis.ipynb`, where the type V coefficient was silently set to zero.
+- The thesis gives the PMB 40 values of types A and B at 50 and 60 C differently in Figures 2.21-2.23 (used here) and in Table 2.17 (interchanged). The selected model pools types A and B and is not affected.
+
+Run: `python revision/round3_analysis.py`

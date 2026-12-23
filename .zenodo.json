@@ -1,6 +1,6 @@
 {
   "title": "Code and data for: Cross-Validated Rut-Growth Modelling and Climate-Based Asphalt Binder Selection Using Small-Sample Wheel-Tracking Data",
-  "description": "Rut-growth curves, final rut depths and Python code for the ICAIIT paper (Paper 61), revision 2.",
+  "description": "Rut-growth curves, final rut depths and Python code for the ICAIIT paper (Paper 61), revision 3.",
   "upload_type": "software",
   "creators": [
     {"name": "Urokov, Aslidin", "affiliation": "Tashkent State Transport University", "orcid": "0000-0002-9412-2708"},
