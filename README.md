@@ -38,7 +38,7 @@ The values were checked against the original test sheets; the PMB 40 values are 
 - `revision/revision2_analysis.ipynb`: model comparison, intervals, Tobit fit and figures with recorded outputs.
 - `revision/revision_analysis.ipynb`: round 1 analysis; its final rut-depth part is superseded, its rut-growth part is still valid.
 
-## Revision 3 (v1.3)
+## Revision 3 (v1.3, v1.4)
 
 - `data/observations_round3.csv`: all 27 observations of the first version next to the revised values, with status (used, censored, excluded), source, value type and parallel readings.
 - `data/field_temperatures.csv`: air and pavement temperature maxima of the 14 regions (data set III).
@@ -46,3 +46,5 @@ The values were checked against the original test sheets; the PMB 40 values are 
 - PMB 40 values of types A and B at 50 and 60 C follow Table 2.17 of the thesis. Figures 2.21-2.23 of the thesis and versions v1.0-v1.2 of this repository give them interchanged. The selected model pools types A and B, so its coefficients, leave-one-out errors, bounds and recommendations are the same in both cases; the errors of the models with a type B term and all grouped errors differ. `revision2_analysis.ipynb` was run with the earlier assignment.
 
 Run: `python revision/round3_analysis.py`
+
+v1.4 adds the supplementary file of the paper (`supplementary/`): photographs of the field and laboratory tests and Tables S1-S4. Data and code are the same as in v1.3.
